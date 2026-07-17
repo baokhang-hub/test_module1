@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    let diemLop = [7, 9, 4, 8, 6, 10, 3, 5];
+
+    document.writeln(`Số lượng học viên trong lớp: ${diemLop.length}`);
+
+    let sum=0;
+    let dtb=0;
+    for (let i = 0; i < diemLop.length; i++) {
+        sum+=diemLop[i];
+    }
+    dtb=sum/diemLop.length;
+
+    document.writeln(`Tổng điểm của cả lớp: ${sum}`);
+    document.writeln(`Điểm trung bình của cả lớp: ${dtb}`);
+</script>
+</body>
+</html>

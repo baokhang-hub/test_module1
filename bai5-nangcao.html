@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    let soLuongPhanTu = +prompt("Nhập số lượng phần tử n của mảng:");
+    let arr = [];
+
+    // 1. Nhập n số nguyên vào mảng
+    for (let i = 0; i < soLuongPhanTu; i++) {
+        let so = +prompt(`Nhập phần tử thứ ${i + 1}:`);
+        arr.push(so);
+    }
+
+    let tongSNT = 0;
+    console.log("Các số nguyên tố có trong mảng là:");
+
+    // 2. Duyệt qua từng phần tử và kiểm tra số nguyên tố trực tiếp
+    for (let i = 0; i < arr.length; i++) {
+        let soHienTai = arr[i];
+
+        // Giả định ban đầu số này là số nguyên tố
+        let laNguyenTo = true;
+
+        // Số nhỏ hơn 2 thì không phải số nguyên tố
+        if (soHienTai < 2) {
+            laNguyenTo = false;
+        } else {
+            for (let j = 2; j < soHienTai; j++) {
+                if (soHienTai % j === 0) {
+                    laNguyenTo = false;
+                    break;
+                }
+            }
+        }
+        if (laNguyenTo) {
+            console.log(soHienTai);
+            tongSNT += soHienTai;
+        }
+    }
+
+    // 3. In ra tổng
+    console.log("Tổng của các số nguyên tố là: " + tongSNT);
+</script>
+</body>
+</html>

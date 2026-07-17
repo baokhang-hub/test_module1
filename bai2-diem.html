@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    let diem = +prompt("Vui lòng nhập điểm của bạn vào đây");
+
+    if (diem < 0 || diem > 10) {
+        alert("Vui lòng nhập lại diểm của bạn");
+    } else if (diem >= 8.0 && diem <= 10) {
+        alert("Bạn được loại giỏi");
+    } else if (6.5 <= diem && diem < 8.0) {
+        alert("Bạn được loại khá");
+    } else if (5.0 <= diem && diem < 6.5) {
+        alert("Bạn được loại trung bình");
+    } else {
+        alert("Bạn được loại yếu");
+    }
+</script>
+</body>
+</html>
